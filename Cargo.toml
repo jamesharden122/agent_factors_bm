@@ -1,0 +1,8 @@
+[package]
+name = "agent_factors_bm"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = { version = "0.4.44", default-features = false}
+minreq = { version = "2.14.1", default-features = false, features = ["https-rustls"] }

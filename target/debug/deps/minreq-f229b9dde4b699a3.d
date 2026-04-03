@@ -1,0 +1,11 @@
+/home/yakaman/Dropbox/Desktop/tesero-sol/software_development/trading/agent_factors_bm/target/debug/deps/minreq-f229b9dde4b699a3.d: /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/lib.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/connection.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/connection/rustls_stream.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/error.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/http_url.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/request.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/response.rs
+
+/home/yakaman/Dropbox/Desktop/tesero-sol/software_development/trading/agent_factors_bm/target/debug/deps/libminreq-f229b9dde4b699a3.rmeta: /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/lib.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/connection.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/connection/rustls_stream.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/error.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/http_url.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/request.rs /home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/response.rs
+
+/home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/lib.rs:
+/home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/connection.rs:
+/home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/connection/rustls_stream.rs:
+/home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/error.rs:
+/home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/http_url.rs:
+/home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/request.rs:
+/home/yakaman/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minreq-2.14.1/src/response.rs:
